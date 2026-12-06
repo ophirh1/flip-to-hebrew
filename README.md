@@ -18,7 +18,7 @@ Open the zip, double-click the Automator package (flipToHebrew.workflow) and cho
 
 ![Install the workflow](doc/install.png "Install the workflow")
 
-In order to assign a shortcut, open System Settings, choose Keyboard, click Keyboard Shortcuts…, choose Services on the left menu, and under General on the right choose flipToHebrew and assign it a shortcut of your choice.
+In order to assign a shortcut, open System Settings, choose Keyboard, click Keyboard Shortcuts…, choose Services on the left menu, and under General on the right choose flipToHebrew and double-click its key combination to assign a shortcut of your choice.
 
 ![Assign a shortcut](doc/shortcut.png "Assign a shortcut")
 
