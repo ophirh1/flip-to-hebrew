@@ -4,18 +4,18 @@ on run {input, parameters}
 	set saved to my clipText()
 	set the clipboard to ""
 	tell application "System Events"
-		keystroke "c" using command down
+		key code 8 using command down
 		delay 0.2
 		if (my clipText()) is "" then -- nothing selected: select all in the focused box
-			keystroke "a" using command down
+			key code 0 using command down
 			delay 0.1
-			keystroke "c" using command down
+			key code 8 using command down
 			delay 0.2
 		end if
 		set t to my clipText()
 		if t is not "" then
 			set the clipboard to my flipText(t)
-			keystroke "v" using command down
+			key code 9 using command down
 			delay 0.3
 		end if
 	end tell
